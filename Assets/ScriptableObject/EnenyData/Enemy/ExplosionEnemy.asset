@@ -1,0 +1,25 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 34da9449f5355c64983d71774f86d6da, type: 3}
+  m_Name: ExplosionEnemy
+  m_EditorClassIdentifier: Assembly-CSharp::ExplosionEnemyData
+  prefab: {fileID: 1726056648276157104, guid: 265e59895ba3dfb4880a9ce2425a356f, type: 3}
+  maxHp: 60
+  moveSpeed: 3
+  healAmount: 0
+  damage: 13
+  attackCooldown: 2
+  drops:
+  - prefab: {fileID: 2720532481747449081, guid: 3ace93cb71e6540499de381020429f9f, type: 3}
+    amount: 25
+    dropRate: 1
+  explosionPrefab: {fileID: 47179307957537765, guid: 2e22386b64359a645bfe9238fa5fb1c0, type: 3}

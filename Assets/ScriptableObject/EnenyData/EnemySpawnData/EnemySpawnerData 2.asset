@@ -1,0 +1,24 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b65ff03d76cee49488d2cba4f4aab551, type: 3}
+  m_Name: EnemySpawnerData 2
+  m_EditorClassIdentifier: Assembly-CSharp::EnemySpawnerData
+  enemySpawner:
+  - enemy: {fileID: 11400000, guid: f104c10548f21744699c9a2e63163d08, type: 2}
+    weight: 40
+  - enemy: {fileID: 11400000, guid: 7a906d5ba94656a4dada04b7123566d5, type: 2}
+    weight: 30
+  - enemy: {fileID: 11400000, guid: 186af441e90add94caf8571d9c3255af, type: 2}
+    weight: 30
+  enemyCount: 20
+  spawnRate: 0.5
+  delayAfterWave: 2

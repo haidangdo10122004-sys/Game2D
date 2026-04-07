@@ -1,0 +1,13 @@
+fileFormatVersion: 2
+guid: 0fc09cd6ac7e02b4bbc9b77d784b6c76
+MonoImporter:
+  externalObjects: {}
+  serializedVersion: 2
+  defaultReferences:
+  - data: {fileID: 11400000, guid: 4d7060d16ec6fb84490f96eec9c78724, type: 2}
+  - hpBarPrefab: {fileID: 5543447311072655643, guid: d92e13a7861b16f409b918c7d2af25f2, type: 3}
+  executionOrder: 0
+  icon: {instanceID: 0}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
